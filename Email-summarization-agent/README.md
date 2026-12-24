@@ -1,6 +1,6 @@
 <div align="center">
  
-<img width="100%" alt="Email Summarizer banner" src="Frontend/screenshort.png" />
+<img width="100%" alt="Email Summarizer banner" src="https://capsule-render.vercel.app/api?type=waving&color=0:C2106A,100:F2469C&height=220&section=header&text=Email%20Summarizer%20%E2%9C%A8&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Long%20emails%20in.%20Clear%20actions%20out.&descAlignY=60&descSize=18" />
  
 ### 💌 Turn long emails into clear summaries, action items, and deadlines
  
@@ -145,26 +145,10 @@ cd Email-summarization-agent
 ```powershell
 cd Backend
 python -m venv .venv
-```
- 
-Activate the virtual environment before installing dependencies:
-
-```powershell
-.\.venv\Scripts\Activate.ps1
-```
-
-On macOS or Linux, use:
-
-```bash
-source .venv/bin/activate
-```
-
-Install the dependencies:
-
-```bash
+.\.venv\Scripts\Activate.ps1    # macOS/Linux: source .venv/bin/activate
 python -m pip install -r requirements.txt
 ```
-
+ 
 ### 3️⃣ Add environment variables
  
 Create `Backend/.env`:
