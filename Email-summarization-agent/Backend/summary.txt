@@ -1,0 +1,23 @@
+Email Summary (2026-12-24)
+========================================
+
+SUMMARY:
+Sarah shared updates to the Q1 project timeline following a client request to accelerate the initial prototype delivery. Design and engineering deadlines have been moved up, and progress will be reviewed during Friday's sync.
+
+KEY POINTS:
+- The client requested the initial prototype delivery date be moved from March 20 to March 10.
+- Design must finalize assets by March 5 at the latest.
+- Engineering needs to prioritize API integration this week.
+- Progress will be reviewed in Friday's sync.
+
+ACTION ITEMS:
+- {'assignee': 'Design team', 'task': 'Finalize assets for the initial prototype'}
+- {'assignee': 'Engineering team', 'task': 'Prioritize API integration this week'}
+- {'assignee': 'Team', 'task': "Review progress in Friday's sync"}
+
+DEADLINES:
+- March 5 (Design asset finalization)
+- March 10 (Initial prototype delivery)
+- Friday (Progress review sync)
+
+URGENCY: High
