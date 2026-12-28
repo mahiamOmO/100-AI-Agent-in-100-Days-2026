@@ -1,0 +1,69 @@
+{
+  "ideas": [
+    {
+      "title": "From Zero to 100: My 100‑Day Sprint of AI Agents",
+      "hook": "What happens when you launch a new AI agent every day for 100 days?",
+      "core_message": "I chronicle the challenges, wins, and unexpected trade‑offs of building 100 specialized AI agents in 100 days, revealing a reproducible framework for rapid AI deployment at scale.",
+      "cta": "What bottlenecks would you anticipate in a similar sprint? Share your thoughts and let’s compare playbooks.",
+      "hashtags": [
+        "#AI",
+        "#Productivity",
+        "#Leadership",
+        "#Automation",
+        "#Founders"
+      ]
+    },
+    {
+      "title": "The Hidden ROI of Micro‑Agents in Enterprise Workflows",
+      "hook": "One minute, one task, one AI agent—could that be the new productivity multiplier?",
+      "core_message": "By dissecting three micro‑agents I built during the 100‑day challenge, I demonstrate how tiny, purpose‑built bots can shave hours off recurring processes and deliver measurable ROI.",
+      "cta": "Which low‑hang‑fruit workflow in your org could benefit from a micro‑agent? Comment your candidate and let’s brainstorm solutions.",
+      "hashtags": [
+        "#AI",
+        "#Enterprise",
+        "#Productivity",
+        "#TechLeadership",
+        "#Innovation"
+      ]
+    },
+    {
+      "title": "Scaling AI Agent Teams: Governance Meets Agility",
+      "hook": "100 agents sound chaotic—until you impose a lightweight governance model.",
+      "core_message": "I outline the governance checklist (versioning, monitoring, handoff protocols) that kept my 100‑agent fleet coherent, secure, and adaptable, offering a template for tech leaders.",
+      "cta": "What governance pain points have you hit when scaling AI tools? Drop a line and let’s co‑create a best‑practice list.",
+      "hashtags": [
+        "#AI",
+        "#Governance",
+        "#Leadership",
+        "#Founders",
+        "#Automation"
+      ]
+    },
+    {
+      "title": "Fail Fast, Iterate Faster: Lessons from 100 Agent Deployments",
+      "hook": "Every failed agent taught me a shortcut that saved weeks on the next one.",
+      "core_message": "Through a rapid‑fail methodology, I extracted five repeatable patterns—data prep, prompt engineering, error handling, user feedback loops, and hand‑off—that accelerated subsequent builds dramatically.",
+      "cta": "Which failure‑to‑learning loop has transformed your product development? Share your story below.",
+      "hashtags": [
+        "#AI",
+        "#Productivity",
+        "#FailFast",
+        "#TechFounders",
+        "#Innovation"
+      ]
+    },
+    {
+      "title": "Human‑AI Symbiosis: Redefining the Knowledge Worker’s Day",
+      "hook": "Imagine a workday where AI agents handle the grunt work, freeing you for strategic impact.",
+      "core_message": "I map a typical knowledge worker’s schedule before and after integrating a suite of AI agents from my 100‑day experiment, highlighting a 30% uplift in high‑value output and reduced burnout.",
+      "cta": "How would you redesign your team's day if AI took over routine tasks? Join the discussion and tag a colleague who’d benefit.",
+      "hashtags": [
+        "#AI",
+        "#Productivity",
+        "#FutureOfWork",
+        "#Leadership",
+        "#TechInnovation"
+      ]
+    }
+  ]
+}
